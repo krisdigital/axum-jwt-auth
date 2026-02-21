@@ -1,6 +1,7 @@
-# Rust + Axum + Diesel JWT Example
+# Rust + Axum + Diesel JWT Test
 
-JWT token authentication using short lived jwt tokens and long lived refresh tokens. The refresh tokens are saved in private cookies and the database.
+Just testing out Axum - JWT token authentication using short lived jwt tokens and long lived refresh tokens. The refresh tokens are saved in private cookies and the database.
+The cookie settings are not final to prevent CSRF - [I moved to codeberg where I fixed some expiration and security issues](https://codeberg.org/krisdigital/Digime).
 
 ## Create a user
 
